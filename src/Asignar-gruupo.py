@@ -1,3 +1,7 @@
+Ejemplos:
+    python src/asignar_grupo.py --dia martes --hora 7 --ruta K43_B11 --minutos 98
+    python src/asignar_grupo.py --dia jueves --hora 17 --lluvia 20 --ruta K43_B11 --minutos 130
+    python src/asignar_grupo.py --dia domingo --hora 10 --ruta L41_Ruta8 --minutos 84
 """
 import argparse
 import json
@@ -90,3 +94,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
